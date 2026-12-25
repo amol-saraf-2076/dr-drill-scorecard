@@ -1,0 +1,7 @@
+{
+  "last_recovered_write":"2026-06-01T07:54:30+00:00",
+  "outage":"2026-06-01T08:00:00+00:00",
+  "service_verified":"2026-06-01T08:17:00+00:00",
+  "rpo_target_minutes":5,
+  "rto_target_minutes":20
+}
